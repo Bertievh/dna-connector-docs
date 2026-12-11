@@ -28,6 +28,7 @@ The DNA Query Processor (`SMADNAQueryProcessor.exe`) handles communication betwe
 ```
 opcondatfile=
 oracleconnfile=
+TrustServerCertificate=True
 ```
 
 **3.** Use the table below to fill in each setting, then save the file.
@@ -45,5 +46,6 @@ A completed `SMADNAQueryProcessor.ini` file:
 ```
 opcondatfile=C:\ProgramData\opconxps\DNA\SMAODBCConfiguration.dat
 oracleconnfile=C:\ProgramData\opconxps\DNA\SMAOracleConnection.ini
+
 ```
 :::
